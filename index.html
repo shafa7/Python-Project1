@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Water Gun</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌿 Snake Water Gun 🎮</h1>
+    <div class="scoreboard">
+      <p>Your Score: <span id="player-score">0</span></p>
+      <p>Computer Score: <span id="computer-score">0</span></p>
+    </div>
+    <div class="choices">
+      <button class="btn" onclick="makeChoice('snake')">🐍</button>
+      <button class="btn" onclick="makeChoice('water')">💧</button>
+      <button class="btn" onclick="makeChoice('gun')">🔫</button>
+    </div>
+    <p id="result">Choose your move!</p>
+    <button onclick="resetGame()">🔄 Reset</button>
+    <button onclick="toggleMute()">🔇/🔊</button>
+  </div>
+  <audio id="bg-music" loop autoplay src="assets/bg.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
